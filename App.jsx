@@ -55,3 +55,17 @@ setTasks((prev) => prev.filter((task) => task.id !== id));
 function clearCompleted() {
 setTasks((prev) => prev.filter((task) => !task.completed));
 }
+
+ return (
+    <>
+      <Header stats={stats} />
+      <TaskForm onAdd={addTask} />
+      <TaskList
+        tasks={tasks}
+        onToggle={toggleTask}
+        onDelete={deleteTask}
+        onClearCompleted={clearCompleted}
+      />
+    </>
+  );
+}

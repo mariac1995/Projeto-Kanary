@@ -3,7 +3,7 @@ import TaskItem from "./TaskItem";
 
 export default function TaskList({ tasks, onToggle, onDelete }) {
 if (tasks.length === 0) {
-return <p className="empty">✨ Nenhuma tarefa ainda</p>;
+return <p className="empty"> Nenhuma tarefa ainda</p>;
 }
 
 
